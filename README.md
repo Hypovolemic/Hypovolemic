@@ -75,9 +75,9 @@ I'm a developer and student from Singapore 🇸🇬 with a passion for database 
 
 <!-- STATS:START -->
 <p>
-  <img alt="Contributions: 900" src="https://img.shields.io/badge/Contributions-900-2EA043?style=for-the-badge&logo=github&logoColor=white" />
-  <img alt="Commits: 208" src="https://img.shields.io/badge/Commits-208-1F6FEB?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="Pull Requests: 59" src="https://img.shields.io/badge/Pull_Requests-59-8957E5?style=for-the-badge" />
+  <img alt="Contributions: 939" src="https://img.shields.io/badge/Contributions-939-2EA043?style=for-the-badge&logo=github&logoColor=white" />
+  <img alt="Commits: 237" src="https://img.shields.io/badge/Commits-237-1F6FEB?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="Pull Requests: 66" src="https://img.shields.io/badge/Pull_Requests-66-8957E5?style=for-the-badge" />
   <img alt="Issues: 169" src="https://img.shields.io/badge/Issues-169-D29922?style=for-the-badge" />
   <img alt="Reviews: 0" src="https://img.shields.io/badge/Reviews-0-BF4B8A?style=for-the-badge" />
   <img alt="Repos Contributed To: 31" src="https://img.shields.io/badge/Repos_Contributed_To-31-57606A?style=for-the-badge" />
